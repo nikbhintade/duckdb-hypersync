@@ -1,0 +1,25 @@
+{
+  "name": "duckdb",
+  "version": "0.0.1",
+  "description": "ingest blockchain data into duckdb using hypersync",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "duckdb",
+    "hypersync",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "dependencies": {
+    "@envio-dev/hypersync-client": "^0.7.1",
+    "duckdb": "^1.4.3"
+  }
+}
